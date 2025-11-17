@@ -188,8 +188,8 @@ def main():
             player = "Pemain"
         print(f"\nSelamat datang, {player}!\n")
         print("=== GAME TEBAK NAMA ===")
-        print("1. Tebak Kota di Indonesia")
-        print("2. Tebak Negara")
+        print("1. Tebak Kota di Indonesia (Clue: Nama Julukan dan Nama Provinsi)")
+        print("2. Tebak Negara (Clue: Nama Makanan Khas dan Nama Benua)")
         print("0. Keluar")
 
         mode = input("Pilih mode: ")
@@ -224,3 +224,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
